@@ -1,6 +1,10 @@
 # Site institutionnel de BeCG International
 
-Site web institutionnel de **BeCG International (Benin Consulting Group)**, cabinet de conseil basé au Bénin. J'ai conçu et développé ce site de bout en bout : structure, design, interface et développement.
+Site en ligne : [becg-i.com](https://becg-i.com)
+
+Site web institutionnel de **BeCG International (Benin Consulting Group)**, cabinet de conseil basé au Bénin.
+
+**Ma réalisation.** J'ai assuré la conception et le développement complets du site : structure, design, interface et développement.
 
 Le code source est privé. Une démonstration commentée peut être organisée sur demande.
 
@@ -8,9 +12,9 @@ Le code source est privé. Une démonstration commentée peut être organisée s
 
 **Accueil.** Présentation du cabinet et de son positionnement.
 
-**Le cabinet.** Identité, équipe et valeurs de BeCG International.
+**Le cabinet.** À propos, équipe et organisation, présence du cabinet.
 
-**Savoir-faire.** Les domaines d'expertise et les services proposés aux clients.
+**Savoir-faire.** Expertises, secteurs d'intervention, approche qualité totale, gestion des risques et sécurité.
 
 **Références.** Les réalisations et les clients accompagnés.
 
